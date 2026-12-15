@@ -5,6 +5,7 @@ import { ThemeProvider } from "@icco/react-common/ThemeProvider"
 import { WebVitals } from "@icco/react-common/WebVitals"
 import type { Metadata, Viewport } from "next"
 import { Roboto_Mono } from "next/font/google"
+import { headers } from "next/headers"
 
 const robotoMono = Roboto_Mono({
   subsets: ["latin"],
@@ -36,15 +37,16 @@ export const viewport: Viewport = {
   width: "device-width",
 }
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode
 }) {
+  const nonce = (await headers()).get("x-nonce") ?? undefined
   return (
     <html lang="en" className={robotoMono.variable} suppressHydrationWarning>
       <body className="font-mono">
-        <ThemeProvider>
+        <ThemeProvider nonce={nonce}>
           <SiteHeader />
           <WebVitals analyticsPath="/analytics/lifeline" />
           <main>{children}</main>
