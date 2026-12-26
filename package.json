@@ -18,7 +18,7 @@
     "start": "next start -p $PORT"
   },
   "dependencies": {
-    "@icco/react-common": "^2026.11214.1",
+    "@icco/react-common": "^2026.11226.1",
     "@opentelemetry/api": "~1.10.0",
     "@tailwindcss/postcss": "^4.3.5",
     "@vercel/otel": "^2.3.0",
@@ -35,7 +35,7 @@
     "@eslint/compat": "^2.1.1",
     "@types/node": "26.6.12",
     "@types/react": "^19.3.4",
-    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.3",
     "typescript": "^7.1.2"
