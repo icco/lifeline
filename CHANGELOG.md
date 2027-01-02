@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/icco/lifeline/compare/v1.0.0...v1.0.1) (2027-01-02)
+
+### Miscellaneous Chores
+
+* **deps:** bump minimatch from 11.0.23 to 11.0.31 ([#380](https://github.com/icco/lifeline/issues/380)) ([b253d39](https://github.com/icco/lifeline/commit/b253d39b9c2f0e8ee7beb998c0eb11354ee58e17))
+
 ## 1.0.0 (2026-12-28)
 
 ### Features
